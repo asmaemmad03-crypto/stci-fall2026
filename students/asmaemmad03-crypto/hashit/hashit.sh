@@ -3,7 +3,9 @@ set -euo pipefail
 VERSION="@VERSION@"
 case "${1:-}" in
   -v|--version) echo "hashit $VERSION" ;;
-  ""|-h|--help) echo "usage: hashit [--check] FILE..." ;;
+<<<<<<< HEAD=
+  ""|-h|--help) echo "usage: hashit [OPTIONS] [--check] FILE..." ;;
+>>>>>>> practice/a
   -c|--check) sha256sum -c "$2" ;;
   *) sha256sum -- "$@" ;;
 esac
